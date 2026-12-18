@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NOVA Antivirus — скачать</title>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@800&family=Red+Hat+Text:wght@400;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0b1433;color:#eef2ff;font:17px/1.55 "Red Hat Text",system-ui,sans-serif}
+header,main,footer{max-width:1100px;margin:auto;padding:24px 20px}
+header{display:flex;align-items:center;gap:12px;font:800 22px "Red Hat Display",sans-serif}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center;padding:40px 0 60px}
+h1{font:800 clamp(34px,6vw,56px)/1.05 "Red Hat Display",sans-serif;margin:0 0 16px}
+p{max-width:60ch;color:#c9d2f5}
+.btn{display:inline-block;background:#4fc1c6;color:#0b1433;font-weight:600;padding:16px 28px;border-radius:10px;text-decoration:none;font-size:18px}
+.btn:focus-visible{outline:3px solid #f7e463;outline-offset:3px}
+.small{font-size:14px;color:#9aa6d6}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;padding:40px 0;border-top:1px solid #23305e}
+.feat h3{margin:0 0 6px;color:#f7e463}
+.feat p{margin:0;font-size:15px}
+.note{background:#131f4a;border-left:4px solid #e8452c;padding:16px 20px;border-radius:6px}
+@media(max-width:760px){.hero{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+<svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 4 8 13v17c0 15 10 26 24 30 14-4 24-15 24-30V13Z" fill="#3b4fd8"/><path d="M22 33l7 7 14-15" stroke="#4fc1c6" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+NOVA Antivirus
+</header>
+<main>
+<section class="hero">
+<div>
+<h1>Защита Windows без лишнего шума</h1>
+<p>Сканирование по сигнатурам, карантин, проверка архивов, защита в реальном времени, проверка подписей файлов и автозагрузки. Работает вместе с Microsoft Defender.</p>
+<p><a class="btn" href="https://github.com/barabolyanemosh-pixel/nova-antivirus/releases/latest/download/NOVA-Antivirus-setup.exe">Скачать для Windows</a></p>
+<p class="small">Windows 10/11, 64-бит. Установщик .exe, 5 МБ. <a style="color:#4fc1c6" href="https://github.com/barabolyanemosh-pixel/nova-antivirus/releases/latest">Версия .msi</a></p>
+</div>
+<svg viewBox="0 0 400 320" role="img" aria-label="Щит NOVA над сеткой файлов">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4fc1c6"/><stop offset="1" stop-color="#3b4fd8"/></linearGradient></defs>
+<g fill="#1b2a63">
+<rect x="20" y="40" width="70" height="50" rx="6"/><rect x="100" y="40" width="70" height="50" rx="6"/><rect x="230" y="40" width="70" height="50" rx="6"/><rect x="310" y="40" width="70" height="50" rx="6"/>
+<rect x="20" y="230" width="70" height="50" rx="6"/><rect x="100" y="230" width="70" height="50" rx="6"/><rect x="230" y="230" width="70" height="50" rx="6"/><rect x="310" y="230" width="70" height="50" rx="6" fill="#e8452c"/>
+</g>
+<path d="M200 30 120 62v62c0 56 34 95 80 110 46-15 80-54 80-110V62Z" fill="url(#g)"/>
+<path d="M165 140l25 25 50-55" stroke="#0b1433" stroke-width="16" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+</section>
+<section class="feat">
+<div><h3>Сканер</h3><p>Быстрая и полная проверка дисков, папок и архивов.</p></div>
+<div><h3>Реальное время</h3><p>Новые файлы проверяются сразу, угрозы уходят в карантин.</p></div>
+<div><h3>USB и автозагрузка</h3><p>Проверка флешек и программ, стартующих с Windows.</p></div>
+<div><h3>Обновления базы</h3><p>Подписанные пакеты сигнатур с откатом при сбое.</p></div>
+</section>
+<p class="note">Установщик пока не подписан цифровой подписью, поэтому Windows SmartScreen может показать предупреждение: «Подробнее» → «Выполнить в любом случае».</p>
+</main>
+<footer class="small">NOVA Antivirus</footer>
+</body>
+</html>
